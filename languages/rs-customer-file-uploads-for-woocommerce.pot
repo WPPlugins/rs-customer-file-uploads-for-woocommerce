@@ -1,0 +1,266 @@
+# Copyright (C) 2026 DevTeam
+# This file is distributed under the same license as the Drag & Drop File Upload for WooCommerce plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: RS Customer File Uploads for WooCommerce 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-09 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: rs-customer-file-uploads-for-woocommerce\n"
+
+msgid "RS Customer File Uploads for WooCommerce requires WooCommerce to be active."
+msgstr ""
+
+msgid "Invalid download link."
+msgstr ""
+
+msgid "Invalid or expired download link."
+msgstr ""
+
+msgid "File not found."
+msgstr ""
+
+msgid "Your upload session is invalid or has expired. Please refresh the page and try again."
+msgstr ""
+
+msgid "File uploads are not enabled for this product."
+msgstr ""
+
+msgid "You can upload a maximum of %d file(s)."
+msgstr ""
+
+msgid "No valid file was uploaded."
+msgstr ""
+
+msgid "File size exceeds the limit of %d MB."
+msgstr ""
+
+msgid "Invalid upload chunk."
+msgstr ""
+
+msgid "File type .%s is not allowed."
+msgstr ""
+
+msgid "Could not save the uploaded file."
+msgstr ""
+
+msgid "Security verification failed: invalid file format, corrupted header, or oversized file."
+msgstr ""
+
+msgid "Invalid upload sequence."
+msgstr ""
+
+msgid "Upload chunk exceeds the configured chunk size."
+msgstr ""
+
+msgid "Invalid or duplicate upload chunk."
+msgstr ""
+
+msgid "Could not save the upload chunk."
+msgstr ""
+
+msgid "The uploaded chunk was incomplete."
+msgstr ""
+
+msgid "Invalid upload session."
+msgstr ""
+
+msgid "Too many upload requests. Please wait a moment and try again."
+msgstr ""
+
+msgid "One or more uploaded files are invalid or have expired. Please upload them again."
+msgstr ""
+
+msgid "Please upload a file before adding this item to your cart."
+msgstr ""
+
+msgid "Uploaded File(s)"
+msgstr ""
+
+msgid "Uploaded Customer File"
+msgstr ""
+
+msgid "Uploaded Files:"
+msgstr ""
+
+msgid "Custom File Upload Fee"
+msgstr ""
+
+msgid "Uploading..."
+msgstr ""
+
+msgid "Upload Complete!"
+msgstr ""
+
+msgid "File exceeds maximum allowed size."
+msgstr ""
+
+msgid "Invalid file extension."
+msgstr ""
+
+msgid "Maximum %d file(s) allowed."
+msgstr ""
+
+msgid "Upload failed."
+msgstr ""
+
+msgid "Upload request failed. Please try again."
+msgstr ""
+
+msgid "Chunked upload failed. Please try again."
+msgstr ""
+
+msgid "✂️ Draw box"
+msgstr ""
+
+msgid "🖐️ Pan image"
+msgstr ""
+
+msgid "Uploaded"
+msgstr ""
+
+msgid "Crop & Rotate Image"
+msgstr ""
+
+msgid "Apply & Upload"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Crop preview"
+msgstr ""
+
+msgid "↺ Rotate left"
+msgstr ""
+
+msgid "↻ Rotate right"
+msgstr ""
+
+msgid "🔍 Zoom in"
+msgstr ""
+
+msgid "🔍 Zoom out"
+msgstr ""
+
+msgid "Ratio: Free"
+msgstr ""
+
+msgid "Ratio: 1:1 (Square)"
+msgstr ""
+
+msgid "Ratio: 4:3"
+msgstr ""
+
+msgid "Ratio: 16:9"
+msgstr ""
+
+msgid "Chunked uploads are disabled for this store."
+msgstr ""
+
+msgid "Product Categories"
+msgstr ""
+
+msgid "Limit the uploader to selected categories. Leave empty to enable it for all products unless disabled per product."
+msgstr ""
+
+msgid "Pending review"
+msgstr ""
+
+msgid "Approved"
+msgstr ""
+
+msgid "Needs changes"
+msgstr ""
+
+msgid "Rejected"
+msgstr ""
+
+msgid "File status"
+msgstr ""
+
+msgid "Optional note for the customer"
+msgstr ""
+
+msgid "Save review"
+msgstr ""
+
+msgid "Could not save the review."
+msgstr ""
+
+msgid "Invalid upload review request."
+msgstr ""
+
+msgid "Uploaded file “%1$s” marked as %2$s."
+msgstr ""
+
+msgid "Review saved."
+msgstr ""
+
+msgid "Artwork update for order #%s"
+msgstr ""
+
+msgid "Hello %1$s,\n\nYour uploaded file “%2$s” for “%3$s” is now marked: %4$s."
+msgstr ""
+
+msgid "Message from the store:"
+msgstr ""
+
+msgid "View your order: %s"
+msgstr ""
+
+msgid "Artwork review"
+msgstr ""
+
+msgid "Uploads for this Variation"
+msgstr ""
+
+msgid "Use Product Default"
+msgstr ""
+
+msgid "Enable Uploads"
+msgstr ""
+
+msgid "Disable Uploads"
+msgstr ""
+
+msgid "Mandatory for this Variation"
+msgstr ""
+
+msgid "Required"
+msgstr ""
+
+msgid "Optional"
+msgstr ""
+
+msgid "Please log in to replace files."
+msgstr ""
+
+msgid "Invalid file selection."
+msgstr ""
+
+msgid "Could not prepare order directory."
+msgstr ""
+
+msgid "Could not save replacement file."
+msgstr ""
+
+msgid "Customer uploaded replacement file “%1$s” for item “%2$s”."
+msgstr ""
+
+msgid "Replacement file uploaded successfully! Pending review."
+msgstr ""
+
+msgid "Upload Replacement"
+msgstr ""
+
+msgid "Uploading replacement..."
+msgstr ""
+
+msgid "Replacement uploaded! Pending review."
+msgstr ""
+
+msgid "Could not upload replacement file."
+msgstr ""

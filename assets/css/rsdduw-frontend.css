@@ -1,0 +1,295 @@
+/* Front-end Drag & Drop File Uploader Styles */
+.dduw-uploader-container {
+    margin: 20px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.dduw-uploader-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #1e293b;
+}
+
+.dduw-dropzone {
+    position: relative;
+    border: 2px dashed #94a3b8;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    background: #f8fafc;
+    transition: all 0.25s ease-in-out;
+    cursor: pointer;
+}
+
+.dduw-dropzone:hover, .dduw-dropzone.dduw-dragover,
+.rsdduw-dropzone:hover, .rsdduw-dropzone.rsdduw-dragover {
+    border-color: var(--rsdduw-accent, var(--dduw-accent, #2563eb));
+    background: #eff6ff;
+    transform: translateY(-1px);
+}
+
+
+.dduw-file-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.dduw-cloud-icon {
+    margin-bottom: 10px;
+}
+
+.dduw-dz-title {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.dduw-dz-subtitle {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Progress Bar */
+.dduw-progress-container {
+    margin-top: 15px;
+}
+
+.dduw-progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.dduw-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    transition: width 0.2s ease;
+    border-radius: 6px;
+}
+
+.dduw-progress-text {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+/* Queue items */
+.dduw-files-queue {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dduw-queue-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.dduw-queue-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dduw-thumb {
+    width: 42px;
+    height: 42px;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid #cbd5e1;
+}
+
+.dduw-file-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 6px;
+    background: #e0f2fe;
+    color: #0284c7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.dduw-customer-file-status {
+    margin-top: 10px;
+    padding: 12px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 13px;
+}
+
+.dduw-customer-file-status ul {
+    margin: 8px 0 0 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.dduw-customer-file-row {
+    padding: 8px 0;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.dduw-customer-file-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.dduw-customer-replace-btn {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    color: #1e293b;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.dduw-customer-replace-btn:hover {
+    background: #eff6ff;
+    border-color: #3b82f6;
+    color: #1d4ed8;
+}
+
+.dduw-file-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.dduw-file-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+    word-break: break-all;
+}
+
+.dduw-file-size {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.dduw-remove-btn {
+    background: none;
+    border: none;
+    color: #ef4444;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.dduw-remove-btn:hover {
+    background: #fee2e2;
+}
+
+/* Cropper Modal */
+.dduw-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+    padding: 20px;
+}
+
+.dduw-modal-card {
+    background: #ffffff;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.dduw-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dduw-modal-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.dduw-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.dduw-modal-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.dduw-cropper-canvas-wrap {
+    max-height: 320px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dduw-cropper-canvas-wrap canvas {
+    max-width: 100%;
+    max-height: 300px;
+}
+
+.dduw-modal-footer {
+    padding: 14px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+/*!
+ * Cropper.js v2.3.0
+ * https://fengyuanchen.github.io/cropperjs
+ *
+ * Copyright 2015-present Chen Fengyuan
+ * Released under the MIT license
+ */
+.dduw-cropper-canvas-wrap cropper-canvas,
+.rsdduw-cropper-canvas-wrap cropper-canvas {
+    display: block;
+    width: 100%;
+    height: 320px;
+    max-height: 50vh;
+    background-color: #f1f5f9;
+}

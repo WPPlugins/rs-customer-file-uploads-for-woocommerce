@@ -1,0 +1,137 @@
+/* Admin Styles for RS Customer File Uploads for WooCommerce */
+.rsdduw-settings-wrap h1,
+.dduw-settings-wrap h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.rsdduw-settings-wrap .nav-tab-wrapper,
+.dduw-settings-wrap .nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+/* Onboarding Checklist */
+.rsdduw-checklist-card,
+.dduw-checklist-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.rsdduw-checklist-header,
+.dduw-checklist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.rsdduw-checklist-header h3,
+.dduw-checklist-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+}
+.rsdduw-checklist-grid,
+.dduw-checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+.rsdduw-check-step,
+.dduw-check-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #f8fafc;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #f1f5f9;
+}
+.rsdduw-check-step.completed,
+.dduw-check-step.completed {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+.rsdduw-check-icon,
+.dduw-check-icon {
+    font-size: 16px;
+    line-height: 1;
+}
+.rsdduw-check-step strong,
+.dduw-check-step strong {
+    display: block;
+    font-size: 13px;
+    color: #1e293b;
+}
+.rsdduw-check-step span,
+.dduw-check-step span {
+    font-size: 11px;
+    color: #64748b;
+}
+
+/* Status Badges */
+.rsdduw-badge-pill,
+.dduw-badge-pill {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.rsdduw-badge-pending,
+.dduw-badge-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+.rsdduw-badge-approved,
+.dduw-badge-approved {
+    background: #dcfce7;
+    color: #166534;
+}
+.rsdduw-badge-rejected,
+.dduw-badge-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+.rsdduw-badge-needs_changes,
+.dduw-badge-needs_changes {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+.rsdduw-file-workflow,
+.dduw-file-workflow {
+    margin-top: 8px;
+    padding: 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+.rsdduw-file-workflow select,
+.rsdduw-file-workflow textarea,
+.dduw-file-workflow select,
+.dduw-file-workflow textarea {
+    width: 100%;
+    margin: 0 0 6px;
+}
+
+.rsdduw-file-workflow textarea,
+.dduw-file-workflow textarea {
+    min-height: 48px;
+    resize: vertical;
+}
+
+.rsdduw-file-status-message,
+.dduw-file-status-message {
+    display: block;
+    margin-top: 5px;
+    color: #2563eb;
+    font-size: 12px;
+}
