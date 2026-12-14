@@ -37,8 +37,15 @@ class RSDDUW_Core {
     }
 
     public function add_plugin_action_links($links) {
+        $upgrade_url = add_query_arg(array(
+            'utm_source'   => 'free_plugin',
+            'utm_medium'   => 'plugin_row',
+            'utm_campaign' => 'upgrade',
+        ), 'https://wp.therssoftware.com/plugins/drag-drop-file-upload/');
+
         $custom_links = array(
-            '<a href="' . esc_url(admin_url('admin.php?page=rsdduw-settings')) . '">' . __('Settings', 'rs-customer-file-uploads-for-woocommerce') . '</a>',
+            '<a href="' . esc_url(admin_url('admin.php?page=rsdduw-settings')) . '">' . esc_html__('Settings', 'rs-customer-file-uploads-for-woocommerce') . '</a>',
+            '<a href="' . esc_url($upgrade_url) . '" target="_blank" rel="noopener noreferrer" style="color:#16a34a;font-weight:700;">⭐ ' . esc_html__('Upgrade to Pro', 'rs-customer-file-uploads-for-woocommerce') . '</a>',
         );
         return array_merge($custom_links, $links);
     }

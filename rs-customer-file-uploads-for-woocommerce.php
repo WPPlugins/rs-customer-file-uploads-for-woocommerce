@@ -3,7 +3,7 @@
  * Plugin Name: RS Customer File Uploads for WooCommerce
  * Plugin URI:  https://wordpress.org/plugins/rs-customer-file-uploads-for-woocommerce/
  * Description: Sleek, high-performance drag and drop file uploader for WooCommerce product pages with instant AJAX uploading, file chunking, cropping, and admin ZIP exports.
- * Version:     1.1.0
+ * Version:     1.1.1
  * Author:      The RS Software
  * Author URI:  https://therssoftware.com/
  * Text Domain: rs-customer-file-uploads-for-woocommerce
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
     exit; // Exit if accessed directly
 }
 
-define('RSDDUW_VERSION', '1.1.0');
+define('RSDDUW_VERSION', '1.1.1');
 define('RSDDUW_TEMP_TTL', 7 * DAY_IN_SECONDS);
 define('RSDDUW_PLUGIN_FILE', __FILE__);
 define('RSDDUW_PATH', plugin_dir_path(__FILE__));

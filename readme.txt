@@ -2,10 +2,10 @@
 Contributors: therssoftware
 Tags: woocommerce, file upload, drag and drop, product attachments, uploader
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,9 @@ Yes, RS Customer File Uploads for WooCommerce is 100% compatible with WooCommerc
 4. **Mobile Responsive Dropzone:** Seamless upload experience on touch devices.
 
 == Changelog ==
+
+= 1.1.1 =
+* Added Upgrade to Pro action link on the WordPress Plugins screen pointing to the updated Pro release page.
 
 = 1.1.0 =
 * Initial official release on WordPress.org.
